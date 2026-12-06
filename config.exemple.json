@@ -1,0 +1,4 @@
+{
+ "marches": ["or", "nasdaq", "bitcoin"],
+ "note": "Marchés : or, argent, pétrole, nasdaq, s&p, dow, dax, cac, eurusd, gbpusd, usdjpy, bitcoin, ethereum, ou un symbole Yahoo (ex. TSLA, AAPL, MC.PA)"
+}
